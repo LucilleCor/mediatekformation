@@ -167,7 +167,7 @@ Le processus est proche de celui de l'application en local.</br>
 - Dézipper le projet dans votre ordinateur. Ouvrir une fenêtre de commandes en mode admin, se positionner dans le dossier du projet et taper "composer install" pour reconstituer le dossier vendor.</br>
 - Choisir un hébergeur et importer vos fichiers dans le gestionnaire de fichiers de votre hébergeur. </br>
 - Dans l'espace base de données de votre hébergeur, créer la BDD 'mediatekformation'.</br>
-- Récupérer le fichier mediatekformation.sql en racine du projet de base (voir url en début de readme) et l'utiliser pour remplir la BDD chez votre hébergeur (si vous voulez mettre un login/pwd d'accès, il faut créer un utilisateur, lui donner les droits sur la BDD et il faut le préciser dans le fichier ".env" en racine du projet).</br>
+- Récupérer le fichier mediatekformation.sql en racine du projet et l'utiliser pour remplir la BDD chez votre hébergeur (si vous voulez mettre un login/pwd d'accès, il faut créer un utilisateur, lui donner les droits sur la BDD et il faut le préciser dans le fichier ".env" en racine du projet).</br>
 - Modifier le fichier .env pour faire en sorte que l’URL de la base de données soit celui fourni par votre hébergeur. </br>
 
 L’adresse pour lancer l’application sera de ce type : http://votre-domaine/mediatekformation/public/index.php
