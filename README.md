@@ -6,8 +6,9 @@ Ici ne sera présente que les fonctions ajoutées dans le cadre de l'atelier de 
 https://github.com/CNED-SLAM/mediatekformation
 
 
-Voici les fonctionnalités ajoutés : </br>
-(Image du tableau d'utilisation utilisateur, triage des formations sur les différentes pages, partie admin / connexion et déconnexion, ajout / modification/ delete de formation, same pour catégorie, same pour playlists) 
+Voici le cas d'utilisation les fonctionnalités ajoutés : </br>
+<img width="693" height="691" alt="Cas utilisation final" src="https://github.com/user-attachments/assets/88db1d1e-04a9-45a8-b5e0-34b9d4c9b1b8" />
+
 
 
 
@@ -15,31 +16,31 @@ Voici les fonctionnalités ajoutés : </br>
 Voici les 10 pages correspondant aux nouvelles fonctionnalités, 5 d'entre elles sont des formulaires de modification ou d'ajout, ou bien la connexion à la partie administrateur du site.
 
 
-### Page 1 : les playlists
+### Page 1 : Les playlists
 Cette page présente les playlists.
 Une nouvelle colonne à été ajoutée pour présenter le nombre de formations de chaque playlist. 
 2 boutons permettent de trier les lignes en ordre croissant ("<") ou décroissant (">").
 
-(Image de la nouvelle présentation)
+<img width="1878" height="921" alt="Page playlists" src="https://github.com/user-attachments/assets/014c8b50-cfd5-4ae5-965c-8883535218cc" />
 
 
-### Page 2 : détail d'une playlist
+### Page 2 : Détail d'une playlist
 Cette page n'est pas accessible par le menu mais uniquement en cliquant sur un bouton "voir détail" dans la page "Playlists".
 La ligne ajoutée ici est pour rappeler le nombre de formations de la playlist sélectionnée.
  
-(Image avec ligne surligné)
+<img width="1878" height="921" alt="Détail playlist" src="https://github.com/user-attachments/assets/58dffc55-152c-4948-b95d-139ec159fa86" />
 
 
-### Page 3 : connexion à la partie admin 
+### Page 3 : Connexion à la partie admin 
 Cette page n'est pas accessible par le menu mais uniquement en ajoutant /admin dans l'URL du site via la page d'accueil. </br>
 Un formulaire s’affiche.</br>
 La première partie demande le login avec un champ pour entrer le texte. La deuxième partie est identique mais elle requiert cette fois-ci le mot de passe. En dessous de ces lignes est le bouton pour se connecter.</br>
 En cas de connexion invalide, une ligne s'affiche en haut de page informant que l'authentification n'est pas valide. Le login ayant été entré se remet dans la première zone de texte. 
 
-(Image de l'authentification)
+<img width="1878" height="921" alt="Authentification" src="https://github.com/user-attachments/assets/8059b432-f91c-46f2-bd6d-9c5d1228182a" />
 
 
-### Page 4 : gestion des formations 
+### Page 4 : Gestion des formations 
 Cette page présente les formations proposées et permet de faire différentes actions vis-à-vis de celles-ci.
 
 La partie haute est identique à la page d'accueil (bannière) mais les boutons présents changent.
@@ -62,7 +63,7 @@ Le fait de cliquer sur une miniature permet d'accéder à la page contenant le d
 Cliquer sur le bouton “Supprimer" affiche une fenêtre pop-up vous demandant de confirmer votre action. Cliquer sur “Annuler” fera que rien ne sera changé. Cliquer sur “Oui”, supprimera la formation de la liste. À faire avec précaution car aucunes des informations de cette formation ne seront récupérables.</br>
 Le bouton “Editer” permet d'accéder à la cinquième page présentée ici, contenant un formulaire de modification de la formulation voulue.
 
-(Image de la page de gestion des formations)
+<img width="1878" height="921" alt="Gestion formations" src="https://github.com/user-attachments/assets/0eb0aeee-be15-492d-ab73-e4af34913f26" />
 
 
 ### Page 5 : Modification d'une formation 
@@ -78,19 +79,19 @@ Un formulaire avec 6 zones s'affiche avec les informations de la formation voulu
 
 Enfin en bas de page est un bouton pour enregistrer les éventuels changements.
 
-(Image de la page de la modification d'une formation)
+<img width="1878" height="921" alt="Editer formation" src="https://github.com/user-attachments/assets/444b5643-86a3-4298-9290-5102d471b8ad" />
 
 
-### Page 6 : ajout d'une formation 
+### Page 6 : Ajout d'une formation 
 Cette page n'est pas accessible par le menu mais uniquement en cliquant sur le bouton “Ajouter une nouvelle formation” dans la page "Formations" de la partie administrateur.</br>
 La partie haute est identique à la page de gestion des formations (bannière et menu).
 
 Le formulaire est identique à la modification mais les champs sont vides sauf celui de la date qui se met automatiquement à la date et l'heure du jour. 
 
-(Image de la page de l'ajout d'une formation)
+<img width="1878" height="921" alt="Ajout formation" src="https://github.com/user-attachments/assets/3cf71f21-9667-46ba-94a5-163a0d8543ac" />
 
 
-### Page 7 : gestion des playlists
+### Page 7 : Gestion des playlists
 Cette page présente les playlists proposées et permet de faire différentes actions vis à vis de celles-ci.
 
 La partie haute est identique à la page de gestion des formations. Un bouton “Ajouter une nouvelle playlist” est présent. Il mène à la neuvième page présentée.
@@ -108,10 +109,10 @@ Par défaut la liste est triée sur la date par ordre décroissant (la playlist 
 Un bouton “Supprimer” est présent, il n'est possible de l'actionner seulement si la playlist ne contient aucune formation. Cliquer sur ce bouton affiche une fenêtre pop-up vous demandant de confirmer votre action. Cliquer sur “annuler” fera que rien ne sera changé. Cliquer sur “Oui”, supprimera la playlist de la liste. À faire avec précaution car aucunes des informations de cette playlist ne seront récupérables.</br>
 Le fait de cliquer sur le bouton “Editer” permet d'accéder à la huitième page contenant un formulaire de modification de la playlist voulue.
 
-(Image de la page de gestion des playlists)
+<img width="1878" height="921" alt="Gestion playlists" src="https://github.com/user-attachments/assets/758a8368-5665-476a-b494-6e44211baede" />
 
 
-### Page 8 : modification d'une playlist 
+### Page 8 : Modification d'une playlist 
 Cette page n'est pas accessible par le menu mais uniquement en cliquant sur le bouton “Editer” dans la page "Playlist" de la partie administrateur.</br>
 La partie haute est identique à la page de gestion des formations (bannière et menu).
 
@@ -122,10 +123,10 @@ Un formulaire avec 2 zones s'affiche : </br>
 Chacun de ces champs peut être modifié et ensuite enregistré grâce au bouton en dessous de ces deux zones. </br>
 Après le formulaire se trouve la liste de toutes les formations liées à cette playlist. 
 
-(Image de la page de modification d'une playlist)
+<img width="1878" height="921" alt="Editer playlist" src="https://github.com/user-attachments/assets/43f91ea0-a74e-41f0-8546-c9c264b0910b" />
 
 
-### Page 9 : ajout d'une playlist 
+### Page 9 : Ajout d'une playlist 
 Cette page n'est pas accessible par le menu mais uniquement en cliquant sur le bouton “Ajouter une nouvelle playlist” dans la page "Playlist" de la partie administrateur.
 La partie haute est identique à la page de gestion des formations (bannière et menu).
 
@@ -133,10 +134,10 @@ Un formulaire avec 2 zones à texte s'affiche :
 La première est pour le nom de la playlist, la seconde est pour la description.
 Un bouton “Enregistrer” est présent juste en dessous.
 
-(Image de la page de l'ajout d'une playlist)
+<img width="1878" height="921" alt="Ajout playlist" src="https://github.com/user-attachments/assets/cad913a8-473a-45c9-9453-d3a9eee19252" />
 
 
-### Page 10 : gestion des catégories 
+### Page 10 : Gestion des catégories 
 Cette page présente les catégories des playlists et des formations, il est possible de les supprimer et d’en ajouter des nouvelles.
 
 La partie haute est identique à la page de gestion des formations. </br>
@@ -148,7 +149,7 @@ La partie centrale contient un tableau composé de 2 colonnes :</br>
 
 Le bouton “Supprimer” n'est utilisable seulement si la catégorie n’est liée à aucune formation ou playlist. Cliquer sur ce bouton affiche une fenêtre pop-up vous demandant de confirmer votre action. Cliquer sur “annuler” fera que rien ne sera changé. Cliquer sur “Oui”, supprimera la catégorie de la liste. 
 
-(Image de la page de gestion des catégories)
+<img width="1878" height="921" alt="Gestion catégories" src="https://github.com/user-attachments/assets/9b731341-9b60-4092-90fc-c59964299f77" />
 
 
 ## Test de l'application en local
