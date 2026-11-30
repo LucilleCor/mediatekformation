@@ -1,86 +1,172 @@
 # Mediatekformation
 ## Présentation
-Ce site, développé avec Symfony 6.4, permet d'accéder aux vidéos d'auto-formation proposées par une chaîne de médiathèques et qui sont aussi accessibles sur YouTube.<br> 
-Actuellement, seule la partie front office a été développée. Elle contient les fonctionnalités globales suivantes :<br>
-![img1](https://github.com/user-attachments/assets/9c5c503b-738d-40cf-ba53-36ba4c0209e8)
-## Les différentes pages
-Voici les 5 pages correspondant aux différents cas d’utilisation.
-### Page 1 : l'accueil
-Cette page présente le fonctionnement du site et les 2 dernières vidéos mises en ligne.<br>
-La partie du haut contient une bannière (logo, nom et phrase présentant le but du site) et le menu permettant d'accéder aux 3 pages principales (Accueil, Formations, Playlists).<br>
-Le centre contient un texte de présentation avec, entre autres, les liens pour accéder aux 2 autres pages principales.<br>
-La partie basse contient les 2 dernières formations mises en ligne. Cliquer sur une image permet d'accéder à la page 3 de présentation de la formation.<br>
-Le bas de page contient un lien pour accéder à la page des CGU : ce lien est présent en bas de chaque page excepté la page des CGU.<br>
-![img2](https://github.com/user-attachments/assets/523b4233-3505-4b8c-9db0-5e7b72965bc6)
-### Page 2 : les formations
-Cette page présente les formations proposées en ligne (accessibles sur YouTube).<br>
-La partie haute est identique à la page d'accueil (bannière et menu).<br>
-La partie centrale contient un tableau composé de 5 colonnes :<br>
-•	La 1ère colonne ("formation") contient le titre de chaque formation.<br>
-•	La 2ème colonne ("playlist") contient le nom de la playlist dans laquelle chaque formation se trouve.<br>
-•	La 3ème colonne ("catégories") contient la ou les catégories concernées par chaque formation (langage…).<br>
-•	La 4ème colonne ("date") contient la date de parution de chaque formation.<br>
-•	LA 5ème contient la capture visible sur YouTube, pour chaque formation.<br>
-Au niveau des colonnes "formation", "playlist" et "date", 2 boutons permettent de trier les lignes en ordre croissant ("<") ou décroissant (">").<br>
-Au niveau des colonnes "formation" et "playlist", il est possible de filtrer les lignes en tapant un texte : seuls les lignes qui contiennent ce texte sont affichées. Si la zone est vide, le fait de cliquer sur "filtrer" permet de retrouver la liste complète.<br> 
-Au niveau de la catégorie, la sélection d'une catégorie dans le combo permet d'afficher uniquement les formations qui ont cette catégorie. Le fait de sélectionner la ligne vide du combo permet d'afficher à nouveau toutes les formations.<br>
-Par défaut la liste est triée sur la date par ordre décroissant (la formation la plus récente en premier).<br>
-Le fait de cliquer sur une miniature permet d'accéder à la troisième page contenant le détail de la formation.<br>
-![img3](https://github.com/user-attachments/assets/bc033cf9-41a5-4cad-a268-8abb400965c5)
-### Page 3 : détail d'une formation
-Cette page n'est pas accessible par le menu mais uniquement en cliquant sur une miniature dans la page "Formations" ou une image dans la page "Accueil".<br>
-La partie haute est identique à la page d'accueil (bannière et menu).<br>
-La partie centrale est séparée en 2 parties :<br>
-•	La partie gauche contient la vidéo qui peut être directement visible dans le site ou sur YouTube.<br>
-•	La partie droite contient la date de parution, le titre de la formation, le nom de la playlist, la liste des catégories et sa description détaillée.<br>
-![img4](https://github.com/user-attachments/assets/f41d05d8-5980-4dc4-9eb7-58d1c31b8a25)
-### Page 4 : les playlists
-Cette page présente les playlists.<br>
-La partie haute est identique à la page d'accueil (bannière et menu).<br>
-La partie centrale contient un tableau composé de 3 colonnes :<br>
-•	La 1ère colonne ("playlist") contient le nom de chaque playlist.<br>
-•	La 2ème colonne ("catégories") contient la ou les catégories concernées par chaque playlist (langage…).<br>
-•	La 3ème contient un bouton pour accéder à la page de présentation de la playlist.<br>
-Au niveau de la colonne "playlist", 2 boutons permettent de trier les lignes en ordre croissant ("<") ou décroissant (">"). Il est aussi possible de filtrer les lignes en tapant un texte : seuls les lignes qui contiennent ce texte sont affichées. Si la zone est vide, le fait de cliquer sur "filtrer" permet de retrouver la liste complète.<br> 
-Au niveau de la catégorie, la sélection d'une catégorie dans le combo permet d'afficher uniquement les playlists qui ont cette catégorie. Le fait de sélectionner la ligne vide du combo permet d'afficher à nouveau toutes les playlists.<br>
-Par défaut la liste est triée sur le nom de la playlist.<br>
-Cliquer sur le bouton "voir détail" d'une playlist permet d'accéder à la page 5 qui présente le détail de la playlist concernée.<br>
-![img5](https://github.com/user-attachments/assets/bbe8934f-8d4b-4da2-8216-60b96b726d8a)
-### Page 5 : détail d'une playlist
-Cette page n'est pas accessible par le menu mais uniquement en cliquant sur un bouton "voir détail" dans la page "Playlists".<br>
-La partie haute est identique à la page d'accueil (bannière et menu).<br>
-La partie centrale est séparée en 2 parties :<br>
-•	La partie gauche contient les informations de la playlist (titre, liste des catégories, description).<br>
-•	La partie droite contient la liste des formations contenues dans la playlist (miniature et titre) avec possibilité de cliquer sur une formation pour aller dans la page de la formation.<br>
-![img6](https://github.com/user-attachments/assets/f216a9e7-084a-4683-9b4e-cada5574a0e2)
-## La base de données
-La base de données exploitée par le site est au format MySQL.
-### Schéma conceptuel de données
-Voici le schéma correspondant à la BDD.<br>
-![img7](https://github.com/user-attachments/assets/f3eca694-bf96-4f6f-811e-9d11a7925e9e)
-<br>video_id contient le code YouTube de la vidéo, qui permet ensuite de lancer la vidéo à l'adresse suivante :<br>
-https://www.youtube.com/embed/<<<video_id>>>
-### Relations issues du schéma
-<code><strong>formation (id, published_at, title, video_id, description, playlist_id)</strong>
-id : clé primaire
-playlist_id : clé étrangère en ref. à id de playlist
-<strong>playlist (id, name, description)</strong>
-id : clé primaire
-<strong>categorie (id, name)</strong>
-id : clé primaire
-<strong>formation_categorie (id_formation, id_categorie)</strong>
-id_formation, id_categorie : clé primaire
-id_formation : clé étrangère en ref. à id de formation
-id_categorie : clé étrangère en ref. à id de categorie</code>
+Ce site, développé avec Symfony 6.4, permet d'accéder aux vidéos d'auto-formation proposées par une chaîne de médiathèques et qui sont aussi accessibles sur YouTube.
+La base de données liée à ce projet est au format MySQL.</br>
+Ici ne sera présente que les fonctions ajoutées dans le cadre de l'atelier de mes études. Pour voir le projets et les fonctionnalités de base veuillez consulter ce repository: </br>
+https://github.com/CNED-SLAM/mediatekformation
 
-Remarques : 
-Les clés primaires des entités sont en auto-incrémentation.<br>
-Le chemin des images (des 2 tailles) n'est pas mémorisé dans la BDD car il peut être fabriqué de la façon suivante :<br>
-"https://i.ytimg.com/vi/" suivi de, soit "/default.jpg" (pour la miniature), soit "/hqdefault.jpg" (pour l'image plus grande de la page d'accueil).
+
+Voici les fonctionnalités ajoutés : </br>
+(Image du tableau d'utilisation utilisateur, triage des formations sur les différentes pages, partie admin / connexion et déconnexion, ajout / modification/ delete de formation, same pour catégorie, same pour playlists) 
+
+
+
+## Les différentes pages
+Voici les 10 pages correspondant aux nouvelles fonctionnalités, 5 d'entre elles sont des formulaires de modification ou d'ajout, ou bien la connexion à la partie administrateur du site.
+
+
+### Page 1 : les playlists
+Cette page présente les playlists.
+Une nouvelle colonne à été ajoutée pour présenter le nombre de formations de chaque playlist. 
+2 boutons permettent de trier les lignes en ordre croissant ("<") ou décroissant (">").
+
+(Image de la nouvelle présentation)
+
+
+### Page 2 : détail d'une playlist
+Cette page n'est pas accessible par le menu mais uniquement en cliquant sur un bouton "voir détail" dans la page "Playlists".
+La ligne ajoutée ici est pour rappeler le nombre de formations de la playlist sélectionnée.
+ 
+(Image avec ligne surligné)
+
+
+### Page 3 : connexion à la partie admin 
+Cette page n'est pas accessible par le menu mais uniquement en ajoutant /admin dans l'URL du site via la page d'accueil. </br>
+Un formulaire s’affiche.</br>
+La première partie demande le login avec un champ pour entrer le texte. La deuxième partie est identique mais elle requiert cette fois-ci le mot de passe. En dessous de ces lignes est le bouton pour se connecter.</br>
+En cas de connexion invalide, une ligne s'affiche en haut de page informant que l'authentification n'est pas valide. Le login ayant été entré se remet dans la première zone de texte. 
+
+(Image de l'authentification)
+
+
+### Page 4 : gestion des formations 
+Cette page présente les formations proposées et permet de faire différentes actions vis-à-vis de celles-ci.
+
+La partie haute est identique à la page d'accueil (bannière) mais les boutons présents changent.
+Maintenant les 3 boutons visibles sont : Formations, Playlists, Catégories.
+
+La partie centrale contient un tableau composé de 6 colonnes :</br>
+• La 1ère colonne ("formation") contient le titre de chaque formation.</br>
+• La 2ème colonne ("playlist") contient le nom de la playlist dans laquelle chaque formation se trouve.</br>
+• La 3ème colonne ("catégories") contient la ou les catégories concernées par chaque formation (langage…).</br>
+• La 4ème colonne ("date") contient la date de parution de chaque formation.</br>
+• La 5ème contient la capture visible sur YouTube, pour chaque formation.</br>
+•La 6ème colonne (“Actions) contient les possibilités d'actions pour chaque formation.</br>
+
+En haut des colonnes "formation", "playlist" et "date", 2 boutons permettent de trier les lignes en ordre croissant ("<") ou décroissant (">").
+Pour les colonnes "formation" et "playlist", il est possible de filtrer les lignes en tapant un texte : seuls les lignes qui contiennent ce texte sont affichées. Si la zone est vide, le fait de cliquer sur "filtrer" permet de retrouver la liste complète.</br>
+Au niveau de la catégorie, la sélection d'une catégorie dans le combo permet d'afficher uniquement les formations qui ont cette catégorie. Le fait de sélectionner la ligne vide du combo permet d'afficher à nouveau toutes les formations.</br>
+Par défaut la liste est triée sur la date par ordre décroissant (la formation la plus récente en premier).
+
+Le fait de cliquer sur une miniature permet d'accéder à la page contenant le détail de la formation.</br>
+Cliquer sur le bouton “Supprimer" affiche une fenêtre pop-up vous demandant de confirmer votre action. Cliquer sur “Annuler” fera que rien ne sera changé. Cliquer sur “Oui”, supprimera la formation de la liste. À faire avec précaution car aucunes des informations de cette formation ne seront récupérables.</br>
+Le bouton “Editer” permet d'accéder à la cinquième page présentée ici, contenant un formulaire de modification de la formulation voulue.
+
+(Image de la page de gestion des formations)
+
+
+### Page 5 : Modification d'une formation 
+Cette page n'est pas accessible par le menu mais uniquement en cliquant sur le bouton “Editer” dans la page "Formations" de la partie administrateur.</br>
+La partie haute est identique à la page de gestion des formations (bannière et menu).
+
+Un formulaire avec 6 zones s'affiche avec les informations de la formation voulue : </br>
+• La première zone est celle de la date de parution de la formation. Il y a donc 5 champs prévus pour modifier : le jour, le mois, l'année, l'heure, les minutes.</br>
+• La seconde zone est à propos du titre de la formation, il suffit de taper les changements dans la zone.</br>
+• La troisième zone est pour l’id de la vidéo, c'est une zone de texte. </br>
+• La quatrième zone est pour choisir la playlist, c'est une liste et cela ne permet de ne faire qu'un seul choix. </br>
+• La cinquième zone est un combo, cela permet d'affilier plusieurs catégories à une même formation. </br>
+
+Enfin en bas de page est un bouton pour enregistrer les éventuels changements.
+
+(Image de la page de la modification d'une formation)
+
+
+### Page 6 : ajout d'une formation 
+Cette page n'est pas accessible par le menu mais uniquement en cliquant sur le bouton “Ajouter une nouvelle formation” dans la page "Formations" de la partie administrateur.</br>
+La partie haute est identique à la page de gestion des formations (bannière et menu).
+
+Le formulaire est identique à la modification mais les champs sont vides sauf celui de la date qui se met automatiquement à la date et l'heure du jour. 
+
+(Image de la page de l'ajout d'une formation)
+
+
+### Page 7 : gestion des playlists
+Cette page présente les playlists proposées et permet de faire différentes actions vis à vis de celles-ci.
+
+La partie haute est identique à la page de gestion des formations. Un bouton “Ajouter une nouvelle playlist” est présent. Il mène à la neuvième page présentée.
+
+La partie centrale contient un tableau composé de 4 colonnes :</br>
+• La 1ème colonne ("playlist") contient le nom de la playlist</br>
+• La 2ème colonne ("nombre de formations") contient le nombre de formation contenu dans la playlist.</br>
+• La 3ème colonne ("catégories") contient la ou les catégories concernées par chaque playlist</br>
+• La 4ème colonne (“Actions”) contient les possibilités d'actions pour chaque formation.
+
+Au niveau de la colonne "playlist", 2 boutons permettent de trier les lignes en ordre croissant ("<") ou décroissant (">"). Il est possible de filtrer les lignes en tapant un texte : seuls les lignes qui contiennent ce texte sont affichées. Si la zone est vide, le fait de cliquer sur "filtrer" permet de retrouver la liste complète.</br>
+Un combo est affiché en haut de la colonne des catégories, la sélection d'une catégorie dans celui-ci permet d'afficher uniquement les playlists qui ont cette catégorie. Le fait de sélectionner la ligne vide du combo permet d'afficher à nouveau toutes les playlists.</br>
+Par défaut la liste est triée sur la date par ordre décroissant (la playlist la plus récente en premier).
+
+Un bouton “Supprimer” est présent, il n'est possible de l'actionner seulement si la playlist ne contient aucune formation. Cliquer sur ce bouton affiche une fenêtre pop-up vous demandant de confirmer votre action. Cliquer sur “annuler” fera que rien ne sera changé. Cliquer sur “Oui”, supprimera la playlist de la liste. À faire avec précaution car aucunes des informations de cette playlist ne seront récupérables.</br>
+Le fait de cliquer sur le bouton “Editer” permet d'accéder à la huitième page contenant un formulaire de modification de la playlist voulue.
+
+(Image de la page de gestion des playlists)
+
+
+### Page 8 : modification d'une playlist 
+Cette page n'est pas accessible par le menu mais uniquement en cliquant sur le bouton “Editer” dans la page "Playlist" de la partie administrateur.</br>
+La partie haute est identique à la page de gestion des formations (bannière et menu).
+
+Un formulaire avec 2 zones s'affiche : </br>
+• La première zone est à texte et est remplie du nom actuel de la playlist.</br>
+• La seconde est identique mais elle est pour la description.</br>
+
+Chacun de ces champs peut être modifié et ensuite enregistré grâce au bouton en dessous de ces deux zones. </br>
+Après le formulaire se trouve la liste de toutes les formations liées à cette playlist. 
+
+(Image de la page de modification d'une playlist)
+
+
+### Page 9 : ajout d'une playlist 
+Cette page n'est pas accessible par le menu mais uniquement en cliquant sur le bouton “Ajouter une nouvelle playlist” dans la page "Playlist" de la partie administrateur.
+La partie haute est identique à la page de gestion des formations (bannière et menu).
+
+Un formulaire avec 2 zones à texte s'affiche : 
+La première est pour le nom de la playlist, la seconde est pour la description.
+Un bouton “Enregistrer” est présent juste en dessous.
+
+(Image de la page de l'ajout d'une playlist)
+
+
+### Page 10 : gestion des catégories 
+Cette page présente les catégories des playlists et des formations, il est possible de les supprimer et d’en ajouter des nouvelles.
+
+La partie haute est identique à la page de gestion des formations. </br>
+Un champ de texte et un bouton “Ajouter” sont présents. Ils permettent de créer une nouvelle catégorie. 
+
+La partie centrale contient un tableau composé de 2 colonnes :</br>
+• La 1ère colonne ("Catégorie") contient le nom de chaque catégorie.</br>
+•La 2ème colonne (“Suppression”) contient un bouton de suppression pour chaque catégorie.</br>
+
+Le bouton “Supprimer” n'est utilisable seulement si la catégorie n’est liée à aucune formation ou playlist. Cliquer sur ce bouton affiche une fenêtre pop-up vous demandant de confirmer votre action. Cliquer sur “annuler” fera que rien ne sera changé. Cliquer sur “Oui”, supprimera la catégorie de la liste. 
+
+(Image de la page de gestion des catégories)
+
+
 ## Test de l'application en local
-- Vérifier que Composer, Git et Wamserver (ou équivalent) sont installés sur l'ordinateur.
-- Télécharger le code et le dézipper dans www de Wampserver (ou dossier équivalent) puis renommer le dossier en "mediatekformation".<br>
-- Ouvrir une fenêtre de commandes en mode admin, se positionner dans le dossier du projet et taper "composer install" pour reconstituer le dossier vendor.<br>
-- Dans phpMyAdmin, se connecter à MySQL en root sans mot de passe et créer la BDD 'mediatekformation'.<br>
-- Récupérer le fichier mediatekformation.sql en racine du projet et l'utiliser pour remplir la BDD (si vous voulez mettre un login/pwd d'accès, il faut créer un utilisateur, lui donner les droits sur la BDD et il faut le préciser dans le fichier ".env" en racine du projet).<br>
-- De préférence, ouvrir l'application dans un IDE professionnel. L'adresse pour la lancer est : http://localhost/mediatekformation/public/index.php<br>
+- Vérifier que Composer, Git et Wampserver (ou équivalent) sont installés sur l'ordinateur.</br>
+- Télécharger le code et le dézipper dans www de Wampserver (ou dossier équivalent) puis renommer le dossier en "mediatekformation".</br>
+- Ouvrir une fenêtre de commandes en mode admin, se positionner dans le dossier du projet et taper "composer install" pour reconstituer le dossier vendor.</br>
+- Dans phpMyAdmin, se connecter à MySQL en root sans mot de passe et créer la BDD 'mediatekformation'.</br>
+- Récupérer le fichier mediatekformation.sql en racine du projet et l'utiliser pour remplir la BDD (si vous voulez mettre un login/pwd d'accès, il faut créer un utilisateur, lui donner les droits sur la BDD et il faut le préciser dans le fichier ".env" en racine du projet).</br>
+
+De préférence, ouvrir l'application dans un IDE professionnel. L'adresse pour la lancer est : http://localhost/mediatekformation/public/index.php
+
+## Tester l’application en ligne 
+Le processus est proche de celui de l'application en local.</br>
+- Vérifier que Composer et Git sont installés sur votre ordinateur, l’utilisation d’un IDE professionnel est recommandé pour effectuer certains changements. </br>
+- Dézipper le projet dans votre ordinateur. Ouvrir une fenêtre de commandes en mode admin, se positionner dans le dossier du projet et taper "composer install" pour reconstituer le dossier vendor.</br>
+- Choisir un hébergeur et importer vos fichiers dans le gestionnaire de fichiers de votre hébergeur. </br>
+- Dans l'espace base de données de votre hébergeur, créer la BDD 'mediatekformation'.</br>
+- Récupérer le fichier mediatekformation.sql en racine du projet de base (voir url en début de readme) et l'utiliser pour remplir la BDD chez votre hébergeur (si vous voulez mettre un login/pwd d'accès, il faut créer un utilisateur, lui donner les droits sur la BDD et il faut le préciser dans le fichier ".env" en racine du projet).</br>
+- Modifier le fichier .env pour faire en sorte que l’URL de la base de données soit celui fourni par votre hébergeur. </br>
+
+L’adresse pour lancer l’application sera de ce type : http://votre-domaine/mediatekformation/public/index.php
